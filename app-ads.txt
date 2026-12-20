@@ -1,0 +1,14 @@
+# app-ads.txt for LF GLOBAL TECH PTE. LTD.
+# Prepared 2026-12-21 by Benk2. NOT READY TO PUBLISH.
+#
+# This file must be served at the root of the developer website listed on the store:
+#   https://lfglobaltech.net/app-ads.txt
+# A copy under a GitHub project path, or under legal.lfglobaltech.net, is not the domain root.
+#
+# Do not add seller lines until a publisher account exists.
+# AdMob / Google line format, after the publisher ID is known:
+#   google.com, pub-XXXXXXXXXXXXXXXX, DIRECT, f08c47fec0942fa0
+# AppLovin MAX line, only if AppLovin gives an LF seller ID:
+#   use the exact line from the AppLovin MAX dashboard.
+#
+# No publisher ID yet. This file intentionally contains no seller record.
