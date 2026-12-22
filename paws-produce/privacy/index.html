@@ -53,8 +53,11 @@
     <li><strong>Firebase Remote Config:</strong> fetches configuration values from Google, such as the minimum supported
       app version (<code>min_version_code</code>), used to tell the Game when an update is required.</li>
     <li><strong>Device and app identifiers:</strong> such as the Firebase App Instance ID (a randomly generated identifier
-      for this installation of the Game), basic device model, operating system version and country/region, used for
-      analytics, crash reporting and Remote Config version checks.</li>
+      for this installation of the Game), the Android Advertising ID (<code>AD_ID</code>) and Android AdServices
+      attribution signals (where enabled on your device), basic device model, operating system version and
+      country/region, used for product analytics, install campaign attribution (Google Ads), crash reporting and Remote
+      Config version checks. You can reset or delete your Advertising ID at any time in your Android device settings
+      (Settings &rarr; Google &rarr; Ads).</li>
   </ul>
   <p>This data is transmitted to Google over the internet and is processed by Google on our behalf. It is not linked to
     your name or to any account, because the Game has none. We do not use it to show ads in the Game, and we do not sell it.</p>
@@ -67,17 +70,18 @@
   <ul>
     <li>names, email addresses, phone numbers or other contact details;</li>
     <li>account or login information (the Game has no accounts);</li>
-    <li>the advertising ID;</li>
     <li>precise location, contacts, photos, camera or microphone data;</li>
     <li>payment information (there are no in-app purchases).</li>
   </ul>
-  <p>The Game contains no ads and no advertising SDKs.</p>
+  <p>The Game displays no in-game ads and includes no third-party ad-display networks (the Android Advertising ID is
+    accessed solely by Firebase Analytics for product analytics and install campaign attribution).</p>
 
   <h2>6. Device permissions</h2>
   <table>
     <tr><th>Permission</th><th>Why</th></tr>
     <tr><td>Vibration (<code>VIBRATE</code>)</td><td>Short vibrations as game feedback. You can turn vibration off in Settings.</td></tr>
-    <tr><td>Internet (<code>INTERNET</code>)</td><td>Used by Firebase Analytics, Crashlytics and Remote Config to send analytics and crash data and to fetch configuration. The Game can still be played offline.</td></tr>
+    <tr><td>Internet &amp; Network State (<code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code>)</td><td>Used by Firebase Analytics, Crashlytics, Remote Config and Google Play In-App Updates to send analytics and crash data, fetch configuration and check for updates. The Game can still be played offline.</td></tr>
+    <tr><td>Advertising ID &amp; AdServices Attribution (<code>AD_ID</code>, <code>ACCESS_ADSERVICES_ATTRIBUTION</code>, <code>ACCESS_ADSERVICES_AD_ID</code>)</td><td>Used by Firebase Analytics (GA4) for product analytics and measuring our Google Ads install campaigns. The Game does not show ads.</td></tr>
   </table>
   <p>Android also lists an internal permission that the system adds to every app of this kind
     (<code>DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION</code>); it only protects the Game's own internal messages and gives
