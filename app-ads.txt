@@ -240,3 +240,6 @@ vidoomy.com, 8953515, RESELLER
 xandr.com, 7353, RESELLER
 zetaglobal.net, 525, RESELLER
 zmaticoo.com, 5135195, RESELLER
+
+# Pangle (LF GLOBAL TECH PTE. LTD. - Account 5049015)
+pangleglobal.com, 5049015, DIRECT
