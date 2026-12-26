@@ -1,0 +1,23 @@
+/* MeoKu: Cat Sudoku Brain Game legal pages. Same palette as the LF legal template. */
+:root { --oat:#F3E6CF; --sage:#8DB596; --terracotta:#D9734E; --cacao:#6B4F3A; --butter:#F6D06F; --sky:#A7D3E8; }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--oat); color: var(--cacao); font: 16px/1.6 -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+.draft-banner { background: var(--terracotta); color: #fff; text-align: center; font-weight: 700; padding: 10px 16px; letter-spacing: .03em; }
+header, main, footer { max-width: 760px; margin: 0 auto; padding: 0 20px; }
+header { padding-top: 24px; }
+header .app { font-size: 14px; text-transform: uppercase; letter-spacing: .08em; color: var(--sage); font-weight: 700; }
+h1 { margin: 4px 0 8px; font-size: 30px; }
+h2 { margin-top: 32px; font-size: 21px; border-bottom: 2px solid var(--butter); padding-bottom: 4px; }
+h3 { font-size: 17px; margin-bottom: 4px; }
+nav { margin: 12px 0 0; }
+nav a { display: inline-block; margin-right: 14px; color: var(--cacao); font-weight: 600; }
+a { color: #8a4a2f; }
+.meta { font-size: 14px; color: #8a735f; }
+.placeholder { background: var(--butter); padding: 0 4px; border-radius: 3px; font-weight: 600; }
+.future { background: #fff8ea; border: 2px dashed var(--terracotta); border-radius: 10px; padding: 4px 18px 12px; margin: 28px 0; }
+.future .label { display: inline-block; background: var(--terracotta); color: #fff; font-size: 13px; font-weight: 700; padding: 2px 8px; border-radius: 4px; margin-top: 12px; }
+.note { background: #e9f3ec; border-left: 4px solid var(--sage); padding: 8px 14px; }
+table { border-collapse: collapse; width: 100%; font-size: 15px; }
+th, td { text-align: left; vertical-align: top; border-bottom: 1px solid #e2d2b6; padding: 6px 8px; }
+th { background: #eadbc0; }
+footer { font-size: 13px; color: #8a735f; padding-top: 24px; padding-bottom: 40px; }
