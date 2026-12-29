@@ -10,7 +10,7 @@
 <header>
   <div class="app">Foxy Squad</div>
   <h1>Privacy Policy</h1>
-  <p class="meta">Last updated: December 28, 2026</p>
+  <p class="meta">Last updated: December 29, 2026</p>
   <nav><a href="../privacy/">Privacy</a><a href="../terms/">Terms</a><a href="../support/">Support</a></nav>
 </header>
 <main>
@@ -19,19 +19,43 @@
 
   <h2>2. Children's Privacy (COPPA &amp; Google Play Families)</h2>
   <div class="note">
-    <p><strong>Foxy Squad</strong> is designed for children ages 4–14 and families. We strictly follow the <strong>Google Play Families Policy</strong>, the <strong>Children's Online Privacy Protection Act (COPPA)</strong>, and applicable child-privacy laws.</p>
+    <p><strong>Foxy Squad</strong> is a family-friendly game for players of all ages, including children ages 4–14. We apply child-directed protections to every player and follow the <strong>Google Play Families Policy</strong>, the <strong>Children's Online Privacy Protection Act (COPPA)</strong>, and applicable child-privacy laws.</p>
     <ul>
-      <li><strong>No Accounts or Personal Info:</strong> The Game does not require sign-in and does not collect names, email addresses, photos, precise location, or chat messages.</li>
-      <li><strong>Child-Directed, Non-Personalized Ads Only:</strong> Ads are served through Google AdMob configured with <code>tagForChildDirectedTreatment = true</code>, <code>maxAdContentRating = G</code>, and non-personalized ads only. We do not use the Advertising ID (AD_ID) for behavioral profiling or remarketing.</li>
+      <li><strong>No Accounts:</strong> The Game does not require sign-in and does not collect names, email addresses, photos, precise location, or chat messages.</li>
+      <li><strong>Child-Directed, Non-Personalized Ads Only:</strong> The Game may show optional rewarded ads (which you can choose to watch for in-game rewards), interstitial ads between parts of play, and banner ads. It does not show ads when the app launches. Timing depends on configurable settings, such as the player's level and how long the player has been playing. Ads are served through Unity LevelPlay and its advertising partners, with Google AdMob also available as a fallback. Google AdMob is configured with <code>tagForChildDirectedTreatment = true</code>, <code>maxAdContentRating = G</code>, and non-personalized ads only, and Unity LevelPlay is configured for child-directed treatment under COPPA.</li>
+      <li><strong>No Tracking:</strong> We do not track players across apps and websites owned by other companies, use data for behavioral profiling or remarketing, or sell personal data for money. On iOS, the Game does not request App Tracking Transparency permission or access the Identifier for Advertisers (IDFA). On Android, the Game removes permissions to access the Advertising ID.</li>
       <li><strong>Local Progress:</strong> Your levels, acorns, stars, and 3D Fox Camp progress are stored locally on your device.</li>
     </ul>
   </div>
 
-  <h2>3. Technical Diagnostics &amp; Analytics</h2>
-  <p>We use Google Firebase (Analytics and Crashlytics) in child-safe mode to measure basic anonymous gameplay stability, crash reports, and level completion balance so we can fix bugs and keep the game fun. No personal information is collected or sold.</p>
+  <h2>3. Third-Party Services (Version 1.0.1)</h2>
+  <p>Starting with version 1.0.1, the Game includes the following third-party software development kits (SDKs):</p>
+  <h3>3.1 Advertising</h3>
+  <ul>
+    <li><strong>Google AdMob (Google Mobile Ads)</strong> (Google LLC) &ndash; delivers non-personalized ads through Unity LevelPlay and serves as a fallback ad provider. <a href="https://policies.google.com/technologies/ads">Google Advertising privacy information</a>.</li>
+    <li><strong>Unity LevelPlay (ironSource)</strong> (Unity Technologies) &ndash; advertising mediation that selects ads from our advertising partners. <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">Unity Game Player and App User Privacy Policy</a>.</li>
+    <li><strong>Unity Ads</strong> (Unity Technologies) &ndash; advertising network. <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">Unity Game Player and App User Privacy Policy</a>.</li>
+    <li><strong>Pangle</strong> (ByteDance) &ndash; advertising network integrated with Unity LevelPlay. Any ads delivered are subject to the child-directed, non-personalized advertising settings described in section 2. <a href="https://www.pangleglobal.com/privacy/enduser-en">Pangle End User Data Privacy Policy</a>.</li>
+    <li><strong>AppLovin MAX</strong> (AppLovin) &ndash; backup advertising mediation SDK. It is included in the Game but is not initialized in the current configuration and will not deliver ads unless enabled later. <a href="https://legal.applovin.com/privacy/">AppLovin Privacy Policy</a>.</li>
+  </ul>
 
-  <h2>4. Parental Rights &amp; Contact</h2>
-  <p>Parents or guardians who have questions about Foxy Squad's privacy practices or wish to request review or deletion of any technical support correspondence may contact us at <a href="mailto:lfglobal.appdev@gmail.com?subject=Foxy%20Squad%20Privacy">lfglobal.appdev@gmail.com</a>.</p>
+  <h3>3.2 Attribution, analytics and diagnostics</h3>
+  <ul>
+    <li><strong>Tenjin</strong> (Tenjin, Inc.) &ndash; install attribution (understanding which advertising campaign or source led to an install) and analytics, including sessions and ad impression and ad revenue information. We configure Tenjin to opt out of collecting the Android Advertising ID, developer device ID, IDFA, Identifier for Vendor (IDFV), and Android App Set ID. <a href="https://tenjin.com/privacy/">Tenjin Privacy Policy</a>.</li>
+    <li><strong>Firebase Analytics / Google Analytics 4 (GA4)</strong> (Google LLC) &ndash; records gameplay and app interaction events (such as first open, level start and level completion) and ad events, together with an app instance identifier, so we can understand and improve the Game. Analytics data exported to Google BigQuery is stored in Singapore (asia-southeast1). <a href="https://policies.google.com/privacy">Google Privacy Policy</a> and <a href="https://firebase.google.com/support/privacy">Firebase Privacy and Security</a>.</li>
+    <li><strong>Firebase Crashlytics</strong> (Google LLC) &ndash; collects crash logs, stack traces, and device and diagnostic information to help us fix bugs and improve stability. <a href="https://firebase.google.com/support/privacy">Firebase Privacy and Security</a>.</li>
+  </ul>
+  <p>We also use <strong>Firebase Remote Config</strong> to retrieve game settings, such as supported app versions and when ads may appear.</p>
+
+  <h2>4. Information Processed, Sharing and Security</h2>
+  <p>Depending on the service, these providers may process information such as app or device installation identifiers, IP address (which can be used to estimate a general location), device model, operating system and app version, gameplay interactions, ad impressions and interactions, and diagnostic information. This information is used to deliver and limit the frequency of non-personalized ads, prevent fraud, measure installs and ad performance, and improve the Game. It is not linked to your name or to any account, because the Game has none.</p>
+  <p>These providers process data under their own privacy policies and retention periods and may process it in countries outside your own. Data sent to these services is transmitted over encrypted connections (HTTPS/TLS).</p>
+
+  <h2>5. Parental Rights &amp; Contact</h2>
+  <p>Parents or guardians who have questions about Foxy Squad's privacy practices, believe their child has provided personal information, or wish to request review or deletion of data or technical support correspondence may contact us at <a href="mailto:lfglobal.appdev@gmail.com?subject=Foxy%20Squad%20Privacy">lfglobal.appdev@gmail.com</a>. Because the Game has no accounts, we may not be able to identify a player's data from an email address alone. We will work with the relevant providers where applicable law gives you rights of access or deletion. Uninstalling the Game removes the progress stored locally on the device.</p>
+
+  <h2>6. Changes to This Policy</h2>
+  <p>If a future version changes the way the Game handles data, we will update this policy and the "Last updated" date above before that version is released and, where required by law, ask for your consent.</p>
 </main>
 </body>
 </html>
