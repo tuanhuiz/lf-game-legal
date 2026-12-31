@@ -243,3 +243,4 @@ zmaticoo.com, 5135195, RESELLER
 
 # Pangle (LF GLOBAL TECH PTE. LTD. - Account 5049015)
 pangleglobal.com, 5049015, DIRECT
+google.com, pub-2459862669566028, DIRECT, f08c47fec0942fa0
