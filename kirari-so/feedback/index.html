@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src https://kirari-so-feedback.lfglobal-appdev.workers.dev; form-action 'none'; base-uri 'none'; object-src 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="feedback-endpoint" content="https://kirari-so-feedback.lfglobal-appdev.workers.dev/v1/feedback">
+<title>Kirari-sō (キラリ荘) Feedback</title>
+<link rel="stylesheet" href="../style.css">
+<script src="feedback.js" defer></script>
+</head>
+<body class="has-lang-switch">
+<header>
+  <div class="app">Kirari-sō (キラリ荘)</div>
+  <h1 data-i18n="h1">Feedback</h1>
+  <nav><a href="../privacy/" data-i18n="navPrivacy">Privacy</a><a href="../terms/" data-i18n="navTerms">Terms</a><a href="../support/" data-i18n="navSupport">Support</a></nav>
+  <div class="lang-switch" role="group" aria-label="Language / 言語 / Ngôn ngữ">
+    <button type="button" data-lang="ja" lang="ja" aria-pressed="false">日本語</button>
+    <button type="button" data-lang="en" lang="en" aria-pressed="true">English</button>
+    <button type="button" data-lang="vi" lang="vi" aria-pressed="false">Tiếng Việt</button>
+  </div>
+</header>
+<main>
+  <p data-i18n="intro">Tell us about bugs, ideas for new features, or outfits and pets you would like to see. We read every message, but we cannot reply to each one.</p>
+  <p class="note" data-i18n="independent">This form is separate from app store reviews. You are always free to rate or review the game on Google Play or the App Store, whatever you send here.</p>
+
+  <noscript><p class="note">This form needs JavaScript. You can also email <a href="mailto:lfglobal.appdev@gmail.com?subject=Kirari-so%20feedback">lfglobal.appdev@gmail.com</a>. / このフォームには JavaScript が必要です。 / Biểu mẫu này cần JavaScript.</p></noscript>
+
+  <form id="fb-form" novalidate hidden>
+    <fieldset class="field" id="cat-group" aria-describedby="cat-err">
+      <legend><span data-i18n="catLabel">Category</span> <span class="req" data-i18n="required">(required)</span></legend>
+      <label class="choice"><input type="radio" name="category" value="bug"> <span data-i18n="catBug">Bug report</span></label>
+      <label class="choice"><input type="radio" name="category" value="feature"> <span data-i18n="catFeature">Feature idea</span></label>
+      <label class="choice"><input type="radio" name="category" value="fashion_pet"> <span data-i18n="catFashionPet">Fashion &amp; Pet idea</span></label>
+      <label class="choice"><input type="radio" name="category" value="other"> <span data-i18n="catOther">Other</span></label>
+      <p class="field-error" id="cat-err" hidden></p>
+    </fieldset>
+
+    <div class="field">
+      <label for="fb-message"><span data-i18n="msgLabel">Message</span> <span class="req" data-i18n="required">(required)</span></label>
+      <textarea id="fb-message" name="message" rows="7" maxlength="1000" aria-describedby="msg-hint msg-count msg-err" aria-required="true"></textarea>
+      <p class="hint" id="msg-hint" data-i18n="msgHint">For bugs, please say what you were doing and what happened.</p>
+      <p class="hint counter" id="msg-count" aria-live="polite">0 / 1,000</p>
+      <p class="field-error" id="msg-err" hidden></p>
+    </div>
+
+    <div class="field">
+      <label for="fb-email"><span data-i18n="emailLabel">Email</span> <span class="opt" data-i18n="optional">(optional)</span></label>
+      <input type="email" id="fb-email" name="email" maxlength="254" autocomplete="email" inputmode="email" aria-describedby="email-hint email-err">
+      <p class="hint" id="email-hint" data-i18n="emailHint">Only if you would like us to be able to contact you about this message.</p>
+      <p class="field-error" id="email-err" hidden></p>
+    </div>
+
+    <div class="hp" aria-hidden="true">
+      <label for="fb-website">Website</label>
+      <input type="text" id="fb-website" name="website" tabindex="-1" autocomplete="off">
+    </div>
+    <input type="hidden" name="app_version" id="fb-version" value="">
+    <input type="hidden" name="lang" id="fb-lang" value="en">
+
+    <p class="warning" data-i18n-html="warning">Please do not include passwords or personal information (such as your real name, address or phone number) in your message. See our <a href="../privacy/">Privacy Policy</a> for how feedback is handled.</p>
+
+    <button type="submit" class="primary" id="fb-submit" data-i18n="submit">Send feedback</button>
+    <p class="status" id="fb-status" role="status" aria-live="polite"></p>
+  </form>
+
+  <div id="fb-done" class="note" hidden tabindex="-1">
+    <p><strong data-i18n="successTitle">Thank you!</strong></p>
+    <p data-i18n="successBody">Your feedback has been sent.</p>
+    <button type="button" id="fb-again" data-i18n="sendAnother">Send another message</button>
+  </div>
+
+  <h2 data-i18n="otherHeading">Other ways to contact us</h2>
+  <p data-i18n-html="otherBody">For help with a specific problem, you can also email <a href="mailto:lfglobal.appdev@gmail.com?subject=Kirari-so%20support">lfglobal.appdev@gmail.com</a>. See the <a href="../support/">Support page</a> for details to include.</p>
+</main>
+<footer>&copy; LF GLOBAL TECH PTE. LTD.</footer>
+</body>
+</html>
